@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/MCA-NIT%20Jamshedpur-blue?style=for-the-badge" />            
 
 7 merged PRs across LLMOps and agent-framework codebases, including Agenta (YC) and Mastra (97k★+ combined across the repos below). I verify root cause before touching code, and ship fixes maintainers don't have to rewrite.
-            
+                                                  
 🔨 **Right now:** 10 PRs in review. LiteLLM router and proxy work: cooling down deployments on stream-fetch failure ([#42815](https://github.com/BerriAI/litellm/pull/42815)), an opt-in flag to honor `Retry-After` across multiple deployments ([#34408](https://github.com/BerriAI/litellm/pull/34408)), capping upstream error bodies at 64 KB ([#34392](https://github.com/BerriAI/litellm/pull/34392)). Plus a Redis streams worker fix in Agenta ([#7587](https://github.com/Agenta-AI/agenta/pull/7587)).
 
 ---
@@ -18,7 +18,7 @@
 | **Mastra** (Agent Framework) | 29.1k★ | *Merged:* removed leaked sub-agent reporting instructions from BUILD/Explore mode prompts ([#24862](https://github.com/mastra-ai/mastra/pull/24862)); fixed dictation transcripts being dropped on normal stop in the React client ([#20016](https://github.com/mastra-ai/mastra/pull/20016)). |
 | **Agenta** (LLMOps, YC) | 4.9k★ | *Merged:* JSON Diff evaluator silently ignoring `case_insensitive_keys` for any key with uppercase characters ([#7161](https://github.com/Agenta-AI/agenta/pull/7161)); trace output column now shows the exception message when outputs is null ([#4747](https://github.com/Agenta-AI/agenta/pull/4747)); correct breadcrumb label for SDK evals ([#4619](https://github.com/Agenta-AI/agenta/pull/4619)). *In review:* Redis streams worker that hung forever on a silent connection, timeout and health check added ([#7587](https://github.com/Agenta-AI/agenta/pull/7587)). Also built a RAG chatbot example (LangChain LCEL + vector retrieval + Agenta tracing), live at agenta-ai-examples.vercel.app. |
 | **TraceRoot** (Observability) | 1k★ | *Merged:* improved how errors are displayed when testing a bring-your-own-key connection ([#1426](https://github.com/traceroot-ai/traceroot/pull/1426)). |
-
+                   
 ---
 
 ## Projects
