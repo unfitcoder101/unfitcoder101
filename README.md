@@ -8,9 +8,9 @@
                                                   
 🔨 **Right now:** 10 PRs in review. LiteLLM router and proxy work: cooling down deployments on stream-fetch failure ([#42815](https://github.com/BerriAI/litellm/pull/42815)), an opt-in flag to honor `Retry-After` across multiple deployments ([#34408](https://github.com/BerriAI/litellm/pull/34408)), capping upstream error bodies at 64 KB ([#34392](https://github.com/BerriAI/litellm/pull/34392)). Plus a Redis streams worker fix in Agenta ([#7587](https://github.com/Agenta-AI/agenta/pull/7587)).
 
----
+---                     
 
-## Open Source
+## Open Source                         
 
 | Repo | Scale | What I actually fixed |
 |---|---|---|
