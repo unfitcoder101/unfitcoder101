@@ -19,9 +19,9 @@
 | **Agenta** (LLMOps, YC) | 4.9k★ | *Merged:* JSON Diff evaluator silently ignoring `case_insensitive_keys` for any key with uppercase characters ([#7161](https://github.com/Agenta-AI/agenta/pull/7161)); trace output column now shows the exception message when outputs is null ([#4747](https://github.com/Agenta-AI/agenta/pull/4747)); correct breadcrumb label for SDK evals ([#4619](https://github.com/Agenta-AI/agenta/pull/4619)). *In review:* Redis streams worker that hung forever on a silent connection, timeout and health check added ([#7587](https://github.com/Agenta-AI/agenta/pull/7587)). Also built a RAG chatbot example (LangChain LCEL + vector retrieval + Agenta tracing), live at agenta-ai-examples.vercel.app. |
 | **TraceRoot** (Observability) | 1k★ | *Merged:* improved how errors are displayed when testing a bring-your-own-key connection ([#1426](https://github.com/traceroot-ai/traceroot/pull/1426)). |
                    
----
+---                         
 
-## Projects
+## Projects                                                 
 **Synthetic Oracle** — ML stock signal engine
 XGBoost + RF + 4 more models, 74% accuracy, 542 NSE stocks,
 13-layer decision engine, SHAP explainability, Groq LLM analysis.
@@ -35,7 +35,7 @@ Judge0 execution, real-time submissions, AI code review via Groq/Llama.
 GitHub API + Google Sheets + Slack webhooks,
 rule-based alert engine, multi-tenant JWT auth.
 [Live](https://startupos-beta.vercel.app) · [Code](https://github.com/unfitcoder101/startupos)
-
+                      
 ---
 
 ## Stack
