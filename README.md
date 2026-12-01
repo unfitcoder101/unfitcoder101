@@ -46,9 +46,9 @@ rule-based alert engine, multi-tenant JWT auth.
 **Data & infra:** MongoDB · PostgreSQL · Redis (Streams) · Docker
 
 **AI / ML:** LangChain · LiteLLM · XGBoost · scikit-learn · SHAP · Groq (Llama)
-
+                  
 **Testing & tooling:** pytest · Vitest · Ruff · Git · GitHub · uv · pnpm
-
+                       
 **Frontend & deployment:** React · Vercel · Netlify
 
 ---
