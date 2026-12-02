@@ -52,10 +52,10 @@ rule-based alert engine, multi-tenant JWT auth.
 **Frontend & deployment:** React · Vercel · Netlify
 
 ---
-
-## Contact
+                                 
+## Contact                    
 [LinkedIn](https://linkedin.com/in/harshvardhan-kasliwal-675207229) ·
 [X](https://x.com/unfitcoder) ·
 [GitHub](https://github.com/unfitcoder101)
 
-📩 Open to remote backend / AI infra roles.
+📩 Open to remote backend / AI infra roles.              
