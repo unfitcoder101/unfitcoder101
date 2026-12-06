@@ -58,4 +58,4 @@ rule-based alert engine, multi-tenant JWT auth.
 [X](https://x.com/unfitcoder) ·
 [GitHub](https://github.com/unfitcoder101)
 
-📩 Open to remote backend / AI infra roles.              
+📩 Open to remote backend / AI infra roles.                       
