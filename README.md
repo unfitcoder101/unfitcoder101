@@ -37,11 +37,11 @@ rule-based alert engine, multi-tenant JWT auth.
 [Live](https://startupos-beta.vercel.app) · [Code](https://github.com/unfitcoder101/startupos)
                       
 ---
-
+                        
 ## Stack
-**Languages:** Python · C++ · TypeScript · JavaScript · SQL                  
+**Languages:** Python · C++ · TypeScript · JavaScript · SQL                                
 
-**Backend:** FastAPI · Node.js · Express · asyncio · REST APIs · JWT             
+**Backend:** FastAPI · Node.js · Express · asyncio · REST APIs · JWT                                
 
 **Data & infra:** MongoDB · PostgreSQL · Redis (Streams) · Docker            
 
