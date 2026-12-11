@@ -20,7 +20,7 @@
 | **TraceRoot** (Observability) | 1.1k★ | *Merged:* improved how errors are displayed when testing a bring-your-own-key connection ([#1426](https://github.com/traceroot-ai/traceroot/pull/1426)). |
                    
 ---                         
-
+                                
 ## Projects                                                 
 **Synthetic Oracle** — ML stock signal engine
 XGBoost + RF + 4 more models, 74% accuracy, 542 NSE stocks,
