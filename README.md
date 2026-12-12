@@ -37,8 +37,8 @@ rule-based alert engine, multi-tenant JWT auth.
 [Live](https://startupos-beta.vercel.app) · [Code](https://github.com/unfitcoder101/startupos)
                       
 ---
-                        
-## Stack
+                                                       
+## Stack                         
 **Languages:** Python · C++ · TypeScript · JavaScript · SQL                                
 
 **Backend:** FastAPI · Node.js · Express · asyncio · REST APIs · JWT                                
@@ -50,9 +50,9 @@ rule-based alert engine, multi-tenant JWT auth.
 **Testing & tooling:** pytest · Vitest · Ruff · Git · GitHub · uv · pnpm                
                        
 **Frontend & deployment:** React · Vercel · Netlify   
-
+                                
 ---
-                                 
+                                                               
 ## Contact                    
 [LinkedIn](https://linkedin.com/in/harshvardhan-kasliwal-675207229) ·
 [X](https://x.com/unfitcoder) ·
